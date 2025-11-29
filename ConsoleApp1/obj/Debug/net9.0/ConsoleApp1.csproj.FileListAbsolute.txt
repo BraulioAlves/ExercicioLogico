@@ -12,3 +12,4 @@
 /home/braulio/Documentos/Console/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.pdb
 /home/braulio/Documentos/Console/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.genruntimeconfig.cache
 /home/braulio/Documentos/Console/ConsoleApp1/obj/Debug/net9.0/ref/ConsoleApp1.dll
+/home/braulio/Documentos/Console/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.sourcelink.json
