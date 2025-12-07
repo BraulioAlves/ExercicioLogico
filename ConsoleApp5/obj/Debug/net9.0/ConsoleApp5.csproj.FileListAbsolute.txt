@@ -1,0 +1,15 @@
+/home/braulio/Documentos/Console/ConsoleApp5/bin/Debug/net9.0/ConsoleApp5
+/home/braulio/Documentos/Console/ConsoleApp5/bin/Debug/net9.0/ConsoleApp5.deps.json
+/home/braulio/Documentos/Console/ConsoleApp5/bin/Debug/net9.0/ConsoleApp5.runtimeconfig.json
+/home/braulio/Documentos/Console/ConsoleApp5/bin/Debug/net9.0/ConsoleApp5.dll
+/home/braulio/Documentos/Console/ConsoleApp5/bin/Debug/net9.0/ConsoleApp5.pdb
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.GeneratedMSBuildEditorConfig.editorconfig
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.AssemblyInfoInputs.cache
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.AssemblyInfo.cs
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.csproj.CoreCompileInputs.cache
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.sourcelink.json
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.dll
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/refint/ConsoleApp5.dll
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.pdb
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ConsoleApp5.genruntimeconfig.cache
+/home/braulio/Documentos/Console/ConsoleApp5/obj/Debug/net9.0/ref/ConsoleApp5.dll

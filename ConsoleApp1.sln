@@ -11,13 +11,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp3", "ConsoleApp3\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp4", "ConsoleApp4\ConsoleApp4.csproj", "{600C6877-1311-4E3D-B507-34EC19E567DD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp5", "ConsoleApp5\ConsoleApp5.csproj", "{9B0ED9B7-1FC0-43B9-90D3-5B07FC3E4C93}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{C9D30D47-E63D-4137-9AF7-DCC48F132B56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -36,5 +35,12 @@ Global
 		{600C6877-1311-4E3D-B507-34EC19E567DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{600C6877-1311-4E3D-B507-34EC19E567DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{600C6877-1311-4E3D-B507-34EC19E567DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B0ED9B7-1FC0-43B9-90D3-5B07FC3E4C93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B0ED9B7-1FC0-43B9-90D3-5B07FC3E4C93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B0ED9B7-1FC0-43B9-90D3-5B07FC3E4C93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B0ED9B7-1FC0-43B9-90D3-5B07FC3E4C93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
